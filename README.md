@@ -29,6 +29,12 @@ Website: [getcutiva.com](https://getcutiva.com) · Support: support@getcutiva.co
 
 ---
 
+## Local models and other AI apps (experimental)
+
+Cutiva is built for Claude Desktop. Other apps that speak MCP can connect too: in Cutiva's setup window, use "Other apps and local models" to copy the entry for your app's `mcp.json` (LM Studio and similar). It offers a compact set of 27 tools, which small models handle better.
+
+What we measured: Qwen3.6 27B (Ollama) completed all five steps of our test edit (import, place the clip, find and cut a slip of the tongue, captions, export) on a Mac with 36 GB, but slowly. We recommend 64 GB or more for local models. Long, multi-step edits work far more reliably with Claude. ChatGPT is not supported yet: it only connects to tools over a public web address.
+
 ## Deutsch
 
 Videos schneiden, indem du Claude sagst, was du willst. Cutiva läuft lokal auf deinem Mac (Apple-Chip, M1 oder neuer)
